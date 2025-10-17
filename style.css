@@ -1,0 +1,68 @@
+body {
+    background-image: url(Library\ POrto.avif),linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: -webkit-image-set();
+    width: 100%;
+    height: 130px;
+    background-blend-mode: overlay;    
+}
+.heading {
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+
+}
+h1 {
+    color: #FFF0D1;
+    font-family: "Sacramento", serif;
+    font-weight: 600;
+    margin-top: 15px;
+}
+.container {
+    display: flex;
+    flex-wrap: wrap;
+}
+.books {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(255,248,232,0.8);
+    margin: 10px;
+    padding: 10px;
+    position: relative;
+    opacity: 0;
+}
+.search {
+    display: flex;
+    justify-content: center;
+}
+#input-field {
+    flex: auto;
+    margin: 0px 20px 10px 10px;
+    padding: 5px;
+    background-color: #E4E0E1;
+    border: grey 2px solid;
+    border-style: dotted;
+    font-family: "Alice", serif;
+    font-weight: 400;
+    font-size: 17px;
+}
+h3, p, a {
+    font-family: "Alice", serif;
+    font-weight: 400;
+}
+h3 {
+    color: #3B3030;
+    font-size: 25px;
+    font-weight: bolder;
+}
+a { 
+    text-decoration: none;
+    color: #6C0345;
+    position: absolute;
+    bottom: 10px;  
+}
+
+
